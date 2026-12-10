@@ -1,0 +1,25 @@
+[
+  {
+    "category": "fix",
+    "summary": "修正时区解析在 UTC+8 下少一天的问题",
+    "pr": 18
+  },
+  {
+    "category": "feature",
+    "summary": "Add JSON release draft generation",
+    "pr": 12
+  },
+  {
+    "category": "docs",
+    "summary": "Document the change record schema"
+  },
+  {
+    "category": "features",
+    "summary": "支持通过标准输出打印发布说明",
+    "pr": 15
+  },
+  {
+    "category": "fix",
+    "summary": "Reject empty summaries before rendering"
+  }
+]
